@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1500" role="img" aria-label="Street Photography placeholder image">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#151C28"/>
+      <stop offset="55%" stop-color="#0B1017"/>
+      <stop offset="100%" stop-color="#8B7FC1"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="25%" cy="18%" r="42%">
+      <stop offset="0%" stop-color="#8B7FC1" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#8B7FC1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="84%" cy="76%" r="38%">
+      <stop offset="0%" stop-color="#C1A77A" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#C1A77A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="1500" fill="url(#bg)"/>
+  <rect width="1200" height="1500" fill="url(#orb1)"/>
+  <rect width="1200" height="1500" fill="url(#orb2)"/>
+  <circle cx="300" cy="310" r="170" fill="none" stroke="rgba(255,255,255,0.10)" stroke-width="2"/>
+  <circle cx="880" cy="1070" r="250" fill="none" stroke="rgba(255,255,255,0.07)" stroke-width="2"/>
+  <path d="M100 1180 C 300 950, 430 860, 690 820 S 1060 930, 1140 1180" fill="none" stroke="rgba(255,255,255,0.10)" stroke-width="2"/>
+  <text x="100" y="145" fill="rgba(255,255,255,0.72)" font-family="Inter, Arial, sans-serif" font-size="30" letter-spacing="10">GEORGEUS PHOTO</text>
+  <text x="100" y="1130" fill="white" font-family="Georgia, 'Times New Roman', serif" font-size="118">Street Photography</text>
+  <text x="100" y="1190" fill="rgba(232,237,245,0.78)" font-family="Inter, Arial, sans-serif" font-size="28">Preview artwork — replace with final photograph before launch</text>
+  <rect x="100" y="1265" width="1000" height="135" rx="28" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.12)"/>
+  <text x="142" y="1342" fill="rgba(255,255,255,0.88)" font-family="Inter, Arial, sans-serif" font-size="36">Multilingual portfolio ready for English, Georgian, and Czech</text>
+</svg>

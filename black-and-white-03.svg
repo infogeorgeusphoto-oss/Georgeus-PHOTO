@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1500" role="img" aria-label="Black and White preview image 3">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0A0E14"/>
+      <stop offset="70%" stop-color="#1A1A1A"/>
+      <stop offset="100%" stop-color="#101722"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="30%" cy="22%" r="40%">
+      <stop offset="0%" stop-color="#E6E6E6" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#E6E6E6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="78%" cy="72%" r="36%">
+      <stop offset="0%" stop-color="#808080" stop-opacity="0.33"/>
+      <stop offset="100%" stop-color="#808080" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="1500" fill="url(#bg)"/>
+  <rect width="1200" height="1500" fill="url(#glowA)"/>
+  <rect width="1200" height="1500" fill="url(#glowB)"/>
+  <circle cx="240" cy="1120" r="180" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="2"/>
+  <circle cx="860" cy="420" r="280" fill="none" stroke="rgba(255,255,255,0.05)" stroke-width="2"/>
+  <rect x="92" y="92" width="1016" height="1316" rx="36" fill="rgba(255,255,255,0.02)" stroke="rgba(255,255,255,0.09)"/>
+  <path d="M130 1050 C 340 900, 500 820, 700 760 S 980 760, 1070 920" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="2"/>
+  <text x="150" y="180" fill="rgba(255,255,255,0.58)" font-family="Inter, Arial, sans-serif" font-size="24" letter-spacing="8">GEORGEUS PHOTO</text>
+  <text x="150" y="1180" fill="white" font-family="Georgia, 'Times New Roman', serif" font-size="84">Black and White</text>
+  <text x="150" y="1260" fill="rgba(232,237,245,0.84)" font-family="Inter, Arial, sans-serif" font-size="36">Georgeus PHOTO</text>
+  <text x="150" y="1312" fill="rgba(232,237,245,0.68)" font-family="Inter, Arial, sans-serif" font-size="30">Ready for custom domain deployment</text>
+</svg>
